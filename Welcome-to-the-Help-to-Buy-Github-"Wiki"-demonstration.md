@@ -1,5 +1,3 @@
-# Welcome to the Help to Buy Github "Wiki" demonstration
-
 ## Getting started
 Some info about why this is here....
 
